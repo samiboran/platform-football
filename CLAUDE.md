@@ -9,6 +9,26 @@ Botan'daki DragonKick projesine dokunma.
 
 ---
 
+## ⚡ YÖN DEĞİŞİKLİĞİ — NEON (04.12.2026, Sami)
+
+Yeni ana yön **NEON**: piksel değil, fütüristik/cyberpunk, çok daha basit bir oyun. Kod `src/neon/`, sayfa `neon/index.html`, yayın adresi **/platform-football/neon/**. Eski piksel oyun (kökteki index.html, aşağıdaki bölümler 1–11) **dokunulmadan** duruyor; yeni iş NEON'a yapılır. Aşağıdaki kurallar NEON için eskilerin yerine geçer.
+
+- **Görünüm:** tek saha, cyberpunk atmosfer (gece şehir silüeti, neon tabelalar, yağmur, ıslak zemin yansımaları, scanline, vinyet). Saha tek renk koyu zemin, neon çizgiler, tenis kortu hissi. Üstten görünüm, derinlik/zıplama/gölge yok.
+- **Ülke yok, karakter seçimi yok.** İki oyuncu renkle ayrılır: P1 camgöbeği, P2 magenta. Siberpunk zırhlı figür (omuz zırhı + kask + vizör).
+- **Top:** son vuranın renginde, arkasında tenis oyunlarındaki gibi **ışık hüzmesi**; hız arttıkça hüzme kalınlaşır.
+- **Sadece iki aksiyon: KAYMA ve ŞUT.** Enerji, power, lob, parry, süper, özel hareket YOK.
+  - Şut: menzildeyken bas (≈0.16 sn tampon). Joystick yönü + karşı kaleye ±62° koni. Boşsa düz.
+  - Gelen topa şutla anında karşılık = **tek vuruş**: ralli hızı +%9 (en çok ×1.9). Topu durdurup vurmak ralliyi sıfırlar.
+  - Kayma: hızlı atılım, 0.9 sn bekleme. Kayarken topa değersen topu yakalarsın.
+  - Gövde: yavaş top ayakta durur; çok hızlı top (>820) gövdeden seker.
+  - Top ayakta en fazla 1.4 sn kalır, sonra kendiliğinden zayıf şut.
+- **Kaleler geniş** (arka duvarın %70'i), oyuncu toptan yavaş: kaleye giden topa kayarak yetişmek oyunun özü.
+- Maç 2 dk, kaleden kaleye, AI rakip.
+- Kontroller: mobil sol joystick + sağda ŞUT (büyük) ve KAYMA; PC WASD/oklar + J/Space/Z/sol tık = şut, K/Shift/X/sağ tık = kayma.
+- Tüm sayılar `src/neon/config.ts`'te. Test için `?debug` → `window.__neon`.
+
+---
+
 ## 0. Yetki ve çalışma şekli
 
 - **Bana sormadan ilerle.** Adım adım onay isteme. Bir adımı bitir, kendin doğrula, commit et, sıradakine geç.

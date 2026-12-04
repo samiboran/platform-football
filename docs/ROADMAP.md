@@ -211,3 +211,20 @@ Etiketler: **(Sami)** = senin kararın, **(₺)** = ücretli servis/hesap, **(ş
 - [ ] Model: tamamen ücretsiz / reklam / uygulama içi satın alma (elmas) / tek seferlik ücret **(Sami)**
 - [ ] Satın alma varsa Google Play Billing + sunucuda makbuz doğrulama **(₺ Play %15–30 komisyon)**
 - [ ] Reklam varsa: rıza ekranı (GDPR/KVKK, Google UMP), ödüllü reklam yerleri, Data safety güncellemesi
+
+
+## N — NEON (04.12.2026 yön değişikliği, CLAUDE.md "YÖN DEĞİŞİKLİĞİ")
+### N0 — Oynanabilir prototip
+- [x] Ayrı sayfa `/neon/` (Vite çoklu sayfa), eski oyun dokunulmadan
+- [x] Tek cyberpunk saha: şehir silüeti, katakana tabela, yağmur, ıslak zemin yansımaları, zemin enerji darbeleri, scanline, vinyet
+- [x] Oyuncu (zırh + kask + vizör), hareket, kayma (0.9 sn bekleme), kaymayla yakalama
+- [x] Şut (koni + tampon), tek vuruş ralli hızlanması, ayakta tutma + otomatik şut, gövdeden sekme
+- [x] Top son vuranın renginde + ışık hüzmesi, vuruşta hitstop/sarsıntı/kenar parlaması
+- [x] Geniş kaleler, gol, 2 dk maç, sonuç, AI rakip
+- [x] Dokunmatik joystick + ŞUT/KAYMA tuşları, PC klavye/fare
+### N1 — His ve cila (Sami'nin geri bildirimine göre)
+- [ ] Gerçek telefonda kontrol hissi ve denge (oyuncu hızı, kayma mesafesi, top hızı)
+- [ ] Ses: sentez neon vuruş, ralli tonu yükselsin, gol sesi, yağmur ambiyansı
+- [ ] Gol anında kısa yavaş çekim + skor tabelası glitch efekti
+- [ ] Başlangıç ekranı (BAŞLA, kontroller), duraklatma
+- [ ] AI zorluk ayarı

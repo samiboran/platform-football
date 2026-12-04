@@ -1,5 +1,6 @@
 import { defineConfig } from 'vite';
 import { readFileSync } from 'node:fs';
+import { resolve } from 'node:path';
 import { serviceWorkerPlugin } from './tools/build/serviceWorkerPlugin';
 
 // Single version source (src/config/version.ts).
@@ -18,5 +19,12 @@ export default defineConfig({
   plugins: [serviceWorkerPlugin()],
   build: {
     outDir: 'dist',
+    // NEON (04.12.2026): second page at /platform-football/neon/.
+    rollupOptions: {
+      input: {
+        main: resolve(__dirname, 'index.html'),
+        neon: resolve(__dirname, 'neon/index.html'),
+      },
+    },
   },
 });

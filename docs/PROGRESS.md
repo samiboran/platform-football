@@ -1276,3 +1276,10 @@ Sami Oturum 19'un top hissini oynadı, "daha iyi ama" diyerek beş somut geri bi
 ## Oturum 66 — (22.11.2026, zamanlanmış) Claude'un yapabileceği M9 maddesi yok; değişiklik yapılmadı, kalanlar Sami'yi bekliyor (bkz. Oturum 57).
 
 ## Oturum 67 — (22.11.2026, zamanlanmış) Claude'un yapabileceği M9 maddesi yok; değişiklik yapılmadı, kalanlar Sami'yi bekliyor (bkz. Oturum 57).
+
+
+## Oturum 68 — NEON prototipi (04.12.2026)
+- Sami yön değiştirdi: piksel yerine fütüristik/cyberpunk, tek saha, ülke yok, sadece kayma + şut, top vuranın renginde ışık hüzmesiyle. CLAUDE.md'ye "YÖN DEĞİŞİKLİĞİ" bölümü eklendi, ROADMAP'e N bölümü.
+- `src/neon/` + `neon/index.html`: oynanabilir prototip, /platform-football/neon/ adresinde. Eski oyun dokunulmadı.
+- Doğrulama (Playwright, `?debug` ile adım adım): tek vuruş dönüşü (sahibi değişir, ralli 1.09), yavaş topu ayakta durdurma, 1.4 sn sonra otomatik şut, kaymayla yakalama, hızlı topun gövdeden sekmesi, gol sayımı; konsol hatası yok.
+- Kalan: N1 (gerçek telefonda his, ses, gol efekti, başlangıç ekranı, AI zorluk).
